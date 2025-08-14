@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nalimela Akshith — Portfolio</title>
+  <meta name="description" content="Portfolio of Nalimela Akshith — Web Developer. HTML, CSS, JavaScript, Node.js, Java, Python.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Scroll Indicator -->
+  <div class="scroll-indicator"></div>
+
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot"></span> Akshith</div>
+      <nav>
+        <ul>
+          <li><a class="active" href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <span class="badge"><i class="ri-sparkling-2-fill"></i> Web Developer</span>
+        <h1 class="title">Nalimela Akshith</h1>
+        <p class="subtitle">I build clean, modern, and high‑performance web experiences. I enjoy working across the stack with HTML, CSS, JavaScript, Node.js, Java and Python.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects"><i class="ri-folder-open-fill"></i> View Projects</a>
+          <a class="btn secondary" href="#contact"><i class="ri-send-plane-2-fill"></i> Contact</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>2+</b><div class="muted">Projects</div></div>
+          <div class="stat"><b>Hyderabad</b><div class="muted">India</div></div>
+        </div>
+      </div>
+      <div class="portrait-wrap">
+        <div aria-hidden="true" class="glow"></div>
+        <div class="portrait">
+          <img src="https://media.istockphoto.com/id/1438185814/photo/college-student-asian-man-and-studying-on-laptop-at-campus-research-and-education-test-exam.jpg?s=612x612&w=0&k=20&c=YmnXshbaBxyRc4Nj43_hLdLD5FLPTbP0p_3-uC7sjik=" alt="Nalimela Akshith">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="sec-head">
+        <h2>About</h2>
+      </div>
+      <div class="card">
+        <p class="muted">I am a passionate web developer from Hyderabad with expertise in creating elegant, user-friendly, and performance-focused websites. My skills span across frontend and backend technologies, allowing me to deliver complete and functional solutions for real-world problems.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="sec-head">
+        <h2>Skills</h2>
+      </div>
+      <div class="card">
+        <div class="skills">
+          <span class="chip"><span>HTML</span></span>
+          <span class="chip"><span>CSS</span></span>
+          <span class="chip"><span>JavaScript</span></span>
+          <span class="chip"><span>Node.js</span></span>
+          <span class="chip"><span>Java</span></span>
+          <span class="chip"><span>Python</span></span>
+        </div>
+        
+        <div class="skill-progress-section">
+          <h3>Skill Proficiency</h3>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>HTML/CSS</span>
+              <span>90%</span>
+            </div>
+            <div class="skill-level skill-90"></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>JavaScript</span>
+              <span>85%</span>
+            </div>
+            <div class="skill-level skill-85"></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>Node.js</span>
+              <span>80%</span>
+            </div>
+            <div class="skill-level skill-80"></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>Java</span>
+              <span>75%</span>
+            </div>
+            <div class="skill-level skill-75"></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-header">
+              <span>Python</span>
+              <span>70%</span>
+            </div>
+            <div class="skill-level skill-70"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="sec-head">
+        <h2>Projects</h2>
+      </div>
+      <div class="grid cards-3">
+        <article class="card project">
+          <div class="thumb"><i class="ri-calculator-fill" aria-hidden="true"></i></div>
+          <h3>Basic Calculator (Java)</h3>
+          <p class="muted">A simple calculator app with addition, subtraction, multiplication and division implemented in Java. Focused on clean I/O and error handling.</p>
+          <a class="btn secondary" href="#"><i class="ri-link"></i> GitHub / Demo</a>
+        </article>
+
+        <article class="card project">
+          <div class="thumb"><i class="ri-stethoscope-fill" aria-hidden="true"></i></div>
+          <h3>Doctor Appointment Management System</h3>
+          <p class="muted">A web app to manage doctors, patients, and booking slots. Includes authentication, scheduling, and appointment history.</p>
+          <a class="btn secondary" href="#"><i class="ri-link"></i> GitHub / Demo</a>
+        </article>
+
+        <article class="card project">
+          <div class="thumb"><i class="ri-todo-fill" aria-hidden="true"></i></div>
+          <h3>Task Management App</h3>
+          <p class="muted">A modern task management application built with HTML, CSS, and JavaScript. Features include task creation, editing, deletion, and local storage.</p>
+          <a class="btn secondary" href="#"><i class="ri-link"></i> GitHub / Demo</a>
+        </article>
+
+        <article class="card project">
+          <div class="thumb"><i class="ri-file-chart-fill" aria-hidden="true"></i></div>
+          <h3>Data Analysis Tool</h3>
+          <p class="muted">A Python-based data analysis tool that processes CSV files and generates insightful visualizations and reports.</p>
+          <a class="btn secondary" href="#"><i class="ri-link"></i> GitHub / Demo</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="sec-head">
+        <h2>Contact</h2>
+      </div>
+      <div class="contact grid">
+        <div class="card tile">
+          <h3><i class="ri-mail-fill"></i> Email</h3>
+          <p><a href="mailto:nalimelaakshith@gmail.com">akshithnalimela@gmail.com</a></p>
+        </div>
+        <div class="card tile">
+          <h3><i class="ri-smartphone-fill"></i> Phone</h3>
+          <p><a href="tel:+917680957645">+91 76809 57645</a></p>
+        </div>
+        <div class="card tile">
+          <h3><i class="ri-map-pin-2-fill"></i> Location</h3>
+          <p>Hyderabad, India</p>
+        </div>
+        <div class="card tile">
+          <h3><i class="ri-share-fill"></i> Social</h3>
+          <p class="muted">
+            <a href="https://github.com/Akshith1290" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Nalimela Akshith. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
